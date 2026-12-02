@@ -7,12 +7,14 @@ import io
 import json
 import os
 import re
+import sys
 import time
 from collections import defaultdict
 from collections.abc import Callable, Iterable, Iterator, Mapping, Sequence
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from contextlib import contextmanager
 from dataclasses import dataclass, replace
+from http.client import IncompleteRead
 from pathlib import Path
 from typing import Any, BinaryIO
 from urllib.error import HTTPError, URLError
@@ -1326,25 +1328,46 @@ def _unavailable_marker(path: Path) -> Path:
     return path.with_suffix(f"{path.suffix}.unavailable")
 
 
-def _read_json_url(url: str) -> dict[str, Any]:
+def _read_metadata_url(url: str, accept: str) -> bytes:
     request = Request(
         url,
-        headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+        headers={"User-Agent": USER_AGENT, "Accept": accept},
     )
-    with urlopen(request, timeout=30) as response:
-        payload = json.loads(response.read())
+    delays = (2, 4)
+    for attempt in range(len(delays) + 1):
+        try:
+            with urlopen(request, timeout=30) as response:
+                return response.read()
+        except (OSError, IncompleteRead) as error:
+            if isinstance(error, HTTPError):
+                retryable = (
+                    error.code in {500, 502, 503, 504}
+                    and (error.headers is None or error.headers.get("Retry-After") is None)
+                )
+                error.close()
+            else:
+                reason = error.reason if isinstance(error, URLError) else error
+                retryable = isinstance(reason, (TimeoutError, ConnectionError, IncompleteRead))
+            if not retryable or attempt == len(delays):
+                raise
+            delay = delays[attempt]
+            print(
+                f"Metadata request to {url} failed: {error}; retrying in {delay}s",
+                file=sys.stderr,
+            )
+            time.sleep(delay)
+    raise AssertionError("metadata request retry loop exhausted")
+
+
+def _read_json_url(url: str) -> dict[str, Any]:
+    payload = json.loads(_read_metadata_url(url, "application/json"))
     if not isinstance(payload, dict):
         raise ValidationError(f"expected a JSON object from {url}")
     return payload
 
 
 def _read_text_url(url: str) -> str:
-    request = Request(
-        url,
-        headers={"User-Agent": USER_AGENT, "Accept": "text/plain"},
-    )
-    with urlopen(request, timeout=30) as response:
-        return response.read().decode("utf-8")
+    return _read_metadata_url(url, "text/plain").decode("utf-8")
 
 
 def _response_results(payload: dict[str, Any], source_name: str) -> list[dict[str, Any]]:

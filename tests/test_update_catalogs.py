@@ -6,10 +6,12 @@ import json
 import os
 import sys
 from dataclasses import replace
+from email.message import Message
 from io import BytesIO
 from pathlib import Path
 from types import SimpleNamespace
-from urllib.error import HTTPError
+from unittest.mock import Mock
+from urllib.error import HTTPError, URLError
 
 import numpy as np
 import pytest
@@ -156,6 +158,66 @@ def test_scryfall_revision_is_extracted_from_selected_bulk_entry(monkeypatch) ->
         "uri": "https://data.scryfall.io/default.jsonl.gz",
         "identity": "bulk-id",
     }
+
+
+def test_scryfall_revision_retries_timeout_and_transient_http_error(monkeypatch) -> None:
+    url = updater.SCRYFALL_BULK_INDEX_URL
+    bulk = {
+        "data": [
+            {
+                "type": "default_cards",
+                "updated_at": "2026-07-24T21:11:04Z",
+                "jsonl_download_uri": "https://data.scryfall.io/default.jsonl.gz",
+            }
+        ]
+    }
+    open_url = Mock(
+        side_effect=[
+            TimeoutError("read timed out"),
+            HTTPError(url, 503, "Service Unavailable", Message(), None),
+            BytesIO(json.dumps(bulk).encode()),
+        ]
+    )
+    sleep = Mock()
+    monkeypatch.setattr(updater, "urlopen", open_url)
+    monkeypatch.setattr(updater.time, "sleep", sleep)
+
+    revision = updater.fetch_scryfall_revision({"bulk_type": "default_cards"})
+
+    assert revision.uri == bulk["data"][0]["jsonl_download_uri"]
+    assert [call.args for call in sleep.call_args_list] == [(2,), (4,)]
+
+
+def test_metadata_request_surfaces_timeout_after_retries(monkeypatch) -> None:
+    open_url = Mock(side_effect=URLError(TimeoutError("read timed out")))
+    monkeypatch.setattr(updater, "urlopen", open_url)
+    monkeypatch.setattr(updater.time, "sleep", Mock())
+
+    with pytest.raises(URLError, match="read timed out"):
+        updater.fetch_tcgcsv_revision()
+
+    assert open_url.call_count == 3
+
+
+@pytest.mark.parametrize(("status", "retry_after"), [(404, None), (503, "120")])
+def test_metadata_request_does_not_retry_permanent_or_deferred_errors(
+    monkeypatch, status, retry_after
+) -> None:
+    headers = Message()
+    if retry_after is not None:
+        headers["Retry-After"] = retry_after
+    url = updater.SCRYFALL_BULK_INDEX_URL
+    open_url = Mock(side_effect=HTTPError(url, status, "unavailable", headers, None))
+    sleep = Mock()
+    monkeypatch.setattr(updater, "urlopen", open_url)
+    monkeypatch.setattr(updater.time, "sleep", sleep)
+
+    with pytest.raises(HTTPError) as raised:
+        updater.fetch_scryfall_revision({"bulk_type": "default_cards"})
+
+    assert raised.value.code == status
+    open_url.assert_called_once()
+    sleep.assert_not_called()
 
 
 @pytest.mark.parametrize(
