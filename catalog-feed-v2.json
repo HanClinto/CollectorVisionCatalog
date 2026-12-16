@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T07:29:40Z",
+  "checked_at": "2026-12-16T07:23:02Z",
   "families": {
     "milo1": {
       "embedding": {
@@ -20,9 +20,9 @@
             "result_identifier": "scryfall_card",
             "recommended": true
           },
-          "current_version": 114,
-          "rows": 115114,
-          "source_updated_at": "2026-12-14T22:06:57.193Z",
+          "current_version": 115,
+          "rows": 115115,
+          "source_updated_at": "2026-12-15T22:06:49.536Z",
           "base": {
             "version": 110,
             "rows": 115094,
@@ -41,30 +41,6 @@
             }
           },
           "updates": {
-            "85": {
-              "from_version": 84,
-              "to_version": 85,
-              "rows": {
-                "added": 9,
-                "updated": 1,
-                "deleted": 80
-              },
-              "recognition_rows": 90,
-              "metadata_rows": 89,
-              "source_updated_at": "2026-11-13T10:06:23.955Z",
-              "assets": {
-                "embeddings": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/scryfall-mtg/version/85/delta-from-84/embeddings.f16.gz",
-                  "size": 2437,
-                  "sha256": "cd400db1707fe935267a9edcd791ef1a5c6a669036ae0b2d2aa5f3e291fa9943"
-                },
-                "records": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/scryfall-mtg/version/85/delta-from-84/records.jsonl.gz",
-                  "size": 2681,
-                  "sha256": "b2778543b9c8056b909ab1ef0414296fab1de00815e1fc36ba079c7078abaa5f"
-                }
-              }
-            },
             "86": {
               "from_version": 85,
               "to_version": 86,
@@ -758,6 +734,30 @@
                   "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/scryfall-mtg/version/114/delta-from-113/records.jsonl.gz",
                   "size": 4703,
                   "sha256": "e898ca04a65b3c065353c2a3fc491a1302d128368e409ff5ad81d98bb6158b46"
+                }
+              }
+            },
+            "115": {
+              "from_version": 114,
+              "to_version": 115,
+              "rows": {
+                "added": 1,
+                "updated": 9,
+                "deleted": 0
+              },
+              "recognition_rows": 10,
+              "metadata_rows": 1,
+              "source_updated_at": "2026-12-15T22:06:49.536Z",
+              "assets": {
+                "embeddings": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/scryfall-mtg/version/115/delta-from-114/embeddings.f16.gz",
+                  "size": 2431,
+                  "sha256": "d1a5910dc01532fc9efdfd75e26c4a1c9c63fa2d27540e9ca333a3cedada9298"
+                },
+                "records": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/scryfall-mtg/version/115/delta-from-114/records.jsonl.gz",
+                  "size": 923,
+                  "sha256": "d6a67635fa91c800dcd4e93bf6368a0e7f13a7dc77b3e236e7a95d66b903a568"
                 }
               }
             }
@@ -2168,9 +2168,9 @@
             "result_identifier": "tcgplayer_product",
             "recommended": true
           },
-          "current_version": 33,
-          "rows": 2196,
-          "source_updated_at": "2026-12-13T20:06:24Z",
+          "current_version": 34,
+          "rows": 2198,
+          "source_updated_at": "2026-12-15T20:10:36Z",
           "base": {
             "version": 30,
             "rows": 2196,
@@ -2189,30 +2189,6 @@
             }
           },
           "updates": {
-            "4": {
-              "from_version": 3,
-              "to_version": 4,
-              "rows": {
-                "added": 1,
-                "updated": 15,
-                "deleted": 0
-              },
-              "recognition_rows": 16,
-              "metadata_rows": 1,
-              "source_updated_at": "2026-08-19T20:05:19Z",
-              "assets": {
-                "embeddings": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-gundam-card-game/version/4/delta-from-3/embeddings.f16.gz",
-                  "size": 3840,
-                  "sha256": "4564fb279a9777fa0c10503be1e9aa92f0926017a9d0a1733f6f5786f023c944"
-                },
-                "records": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-gundam-card-game/version/4/delta-from-3/records.jsonl.gz",
-                  "size": 604,
-                  "sha256": "5449b1633feb919a671c8a8f455b213f3e39742cf90b2ffe650f19e4bc0fe7ce"
-                }
-              }
-            },
             "5": {
               "from_version": 4,
               "to_version": 5,
@@ -2896,6 +2872,30 @@
                   "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-gundam-card-game/version/33/delta-from-32/records.jsonl.gz",
                   "size": 324,
                   "sha256": "9536361384f70d9fac9f413fcab6873b5288de175e16ece9e75f82926bc61be6"
+                }
+              }
+            },
+            "34": {
+              "from_version": 33,
+              "to_version": 34,
+              "rows": {
+                "added": 2,
+                "updated": 0,
+                "deleted": 0
+              },
+              "recognition_rows": 2,
+              "metadata_rows": 2,
+              "source_updated_at": "2026-12-15T20:10:36Z",
+              "assets": {
+                "embeddings": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-gundam-card-game/version/34/delta-from-33/embeddings.f16.gz",
+                  "size": 535,
+                  "sha256": "202c465fddc74cc6dd883a1bf4848accfc66183cc2e7e662651dadf6823ac7be"
+                },
+                "records": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-gundam-card-game/version/34/delta-from-33/records.jsonl.gz",
+                  "size": 256,
+                  "sha256": "559e890fe09c4c5887caa3cc4ae4a6900d67035f213ad820d13447b8577b4296"
                 }
               }
             }
@@ -3664,9 +3664,9 @@
             "result_identifier": "tcgplayer_product",
             "recommended": true
           },
-          "current_version": 98,
-          "rows": 118971,
-          "source_updated_at": "2026-12-14T20:06:31Z",
+          "current_version": 99,
+          "rows": 118973,
+          "source_updated_at": "2026-12-15T20:10:36Z",
           "base": {
             "version": 90,
             "rows": 118958,
@@ -3685,30 +3685,6 @@
             }
           },
           "updates": {
-            "69": {
-              "from_version": 68,
-              "to_version": 69,
-              "rows": {
-                "added": 17,
-                "updated": 39,
-                "deleted": 0
-              },
-              "recognition_rows": 56,
-              "metadata_rows": 17,
-              "source_updated_at": "2026-11-06T20:05:28Z",
-              "assets": {
-                "embeddings": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-mtg/version/69/delta-from-68/embeddings.f16.gz",
-                  "size": 13241,
-                  "sha256": "c859ec976af73f4d09ac012115e97871d69d7e9cdf693ebbe6ab4a8857c66be3"
-                },
-                "records": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-mtg/version/69/delta-from-68/records.jsonl.gz",
-                  "size": 1518,
-                  "sha256": "984fb52858f6fae56617e52587fedec0561066e401cc57d5f9e4a1d6e1ebbdd0"
-                }
-              }
-            },
             "70": {
               "from_version": 69,
               "to_version": 70,
@@ -4404,6 +4380,30 @@
                   "sha256": "e688bf80e8996ab8c11eebcba8e8e0d70dd0e16158a0097ae5e7307c05c19e7a"
                 }
               }
+            },
+            "99": {
+              "from_version": 98,
+              "to_version": 99,
+              "rows": {
+                "added": 2,
+                "updated": 33,
+                "deleted": 0
+              },
+              "recognition_rows": 35,
+              "metadata_rows": 2,
+              "source_updated_at": "2026-12-15T20:10:36Z",
+              "assets": {
+                "embeddings": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-mtg/version/99/delta-from-98/embeddings.f16.gz",
+                  "size": 8304,
+                  "sha256": "dca316e52b41bf128a3d923ff46b870bc3cd7adafc55b590304e54decfc2b4c8"
+                },
+                "records": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-mtg/version/99/delta-from-98/records.jsonl.gz",
+                  "size": 1025,
+                  "sha256": "3595c20494a68ae44f893571cee055ef4796565941767cccf149b58c054f5618"
+                }
+              }
             }
           }
         },
@@ -4417,9 +4417,9 @@
             "result_identifier": "tcgplayer_product",
             "recommended": true
           },
-          "current_version": 46,
-          "rows": 7353,
-          "source_updated_at": "2026-12-11T20:06:12Z",
+          "current_version": 47,
+          "rows": 7356,
+          "source_updated_at": "2026-12-15T20:10:36Z",
           "base": {
             "version": 40,
             "rows": 7306,
@@ -4438,30 +4438,6 @@
             }
           },
           "updates": {
-            "17": {
-              "from_version": 16,
-              "to_version": 17,
-              "rows": {
-                "added": 1,
-                "updated": 1,
-                "deleted": 0
-              },
-              "recognition_rows": 2,
-              "metadata_rows": 1,
-              "source_updated_at": "2026-09-16T20:05:50Z",
-              "assets": {
-                "embeddings": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-one-piece/version/17/delta-from-16/embeddings.f16.gz",
-                  "size": 535,
-                  "sha256": "da8b51bbceb91242f4d9131de3283c5eb5f044a4e17afc0f99292aeca7915a18"
-                },
-                "records": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-one-piece/version/17/delta-from-16/records.jsonl.gz",
-                  "size": 288,
-                  "sha256": "1d52c5b132269022a62289d0833dc9b8490ce462c5712fc1c9b52299ac35b048"
-                }
-              }
-            },
             "18": {
               "from_version": 17,
               "to_version": 18,
@@ -5152,6 +5128,30 @@
                   "sha256": "308e5304d617bb1b13e267596216ecc6064f8b7162b5e59111e684443f684dc6"
                 }
               }
+            },
+            "47": {
+              "from_version": 46,
+              "to_version": 47,
+              "rows": {
+                "added": 3,
+                "updated": 0,
+                "deleted": 0
+              },
+              "recognition_rows": 3,
+              "metadata_rows": 3,
+              "source_updated_at": "2026-12-15T20:10:36Z",
+              "assets": {
+                "embeddings": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-one-piece/version/47/delta-from-46/embeddings.f16.gz",
+                  "size": 782,
+                  "sha256": "d56d09e1be5ac942bb00eb0711f244fb36af9a0c9196777b4c24c9186e827da7"
+                },
+                "records": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-one-piece/version/47/delta-from-46/records.jsonl.gz",
+                  "size": 331,
+                  "sha256": "dba5dd8492cd36e0218037a038ddfef0c5c6d5a3a8f0213ba116a0ad6ea3b12c"
+                }
+              }
             }
           }
         },
@@ -5165,9 +5165,9 @@
             "result_identifier": "tcgplayer_product",
             "recommended": true
           },
-          "current_version": 88,
-          "rows": 27486,
-          "source_updated_at": "2026-12-14T20:06:31Z",
+          "current_version": 89,
+          "rows": 27487,
+          "source_updated_at": "2026-12-15T20:10:36Z",
           "base": {
             "version": 80,
             "rows": 27485,
@@ -5186,30 +5186,6 @@
             }
           },
           "updates": {
-            "59": {
-              "from_version": 58,
-              "to_version": 59,
-              "rows": {
-                "added": 0,
-                "updated": 1,
-                "deleted": 0
-              },
-              "recognition_rows": 1,
-              "metadata_rows": 0,
-              "source_updated_at": "2026-11-02T20:06:18Z",
-              "assets": {
-                "embeddings": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-pokemon/version/59/delta-from-58/embeddings.f16.gz",
-                  "size": 279,
-                  "sha256": "7534bdaa6174cc2d12b4be9e950c113f15f8f7d77d1d1579b1f54055ba326f00"
-                },
-                "records": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-pokemon/version/59/delta-from-58/records.jsonl.gz",
-                  "size": 135,
-                  "sha256": "c4fc04269a868bd86b9f8393954dbc8f651b0803486f522da84f73715bc70bee"
-                }
-              }
-            },
             "60": {
               "from_version": 59,
               "to_version": 60,
@@ -5905,6 +5881,30 @@
                   "sha256": "f825ca1152bab32225abc6e88c2b3bfea4da7eba4ea4e4f5afb67ae9c9f88ed7"
                 }
               }
+            },
+            "89": {
+              "from_version": 88,
+              "to_version": 89,
+              "rows": {
+                "added": 1,
+                "updated": 1,
+                "deleted": 0
+              },
+              "recognition_rows": 2,
+              "metadata_rows": 1,
+              "source_updated_at": "2026-12-15T20:10:36Z",
+              "assets": {
+                "embeddings": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-pokemon/version/89/delta-from-88/embeddings.f16.gz",
+                  "size": 535,
+                  "sha256": "b43328279993b049c0a7bd46dafcc0108369aa49917cc8a5b9162e4585cd25be"
+                },
+                "records": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-pokemon/version/89/delta-from-88/records.jsonl.gz",
+                  "size": 246,
+                  "sha256": "9943819533d8c76573a21c9080f8d7fbc5adcae1f7ee80051c4b45427baeeddf"
+                }
+              }
             }
           }
         },
@@ -5918,9 +5918,9 @@
             "result_identifier": "tcgplayer_product",
             "recommended": true
           },
-          "current_version": 42,
+          "current_version": 43,
           "rows": 28176,
-          "source_updated_at": "2026-12-14T20:06:31Z",
+          "source_updated_at": "2026-12-15T20:10:36Z",
           "base": {
             "version": 40,
             "rows": 28176,
@@ -5939,30 +5939,6 @@
             }
           },
           "updates": {
-            "13": {
-              "from_version": 12,
-              "to_version": 13,
-              "rows": {
-                "added": 21,
-                "updated": 182,
-                "deleted": 0
-              },
-              "recognition_rows": 203,
-              "metadata_rows": 52,
-              "source_updated_at": "2026-09-22T20:05:22Z",
-              "assets": {
-                "embeddings": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-pokemon-japan/version/13/delta-from-12/embeddings.f16.gz",
-                  "size": 47942,
-                  "sha256": "6995d73640d6791c176760ac9f0183498301d7ad47d0b13781b020702546f893"
-                },
-                "records": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-pokemon-japan/version/13/delta-from-12/records.jsonl.gz",
-                  "size": 3464,
-                  "sha256": "6139ced4926396bd10d07b22a62c8d4ca9084320d4b405539abf7453e11b9ad0"
-                }
-              }
-            },
             "14": {
               "from_version": 13,
               "to_version": 14,
@@ -6628,6 +6604,25 @@
                   "sha256": "f20742f3e10fa858408f8fcde357ee63a75218af8a75205423b3440de0b39a3b"
                 }
               }
+            },
+            "43": {
+              "from_version": 42,
+              "to_version": 43,
+              "rows": {
+                "added": 0,
+                "updated": 1,
+                "deleted": 0
+              },
+              "recognition_rows": 0,
+              "metadata_rows": 1,
+              "source_updated_at": "2026-12-15T20:10:36Z",
+              "assets": {
+                "records": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-pokemon-japan/version/43/delta-from-42/records.jsonl.gz",
+                  "size": 212,
+                  "sha256": "944b6a5ff972d289745d497f169d223a2366984e6c95d8f9fcd63ff5846e7afa"
+                }
+              }
             }
           }
         },
@@ -6641,9 +6636,9 @@
             "result_identifier": "tcgplayer_product",
             "recommended": true
           },
-          "current_version": 33,
+          "current_version": 34,
           "rows": 1708,
-          "source_updated_at": "2026-12-14T20:06:31Z",
+          "source_updated_at": "2026-12-15T20:10:36Z",
           "base": {
             "version": 30,
             "rows": 1701,
@@ -6662,30 +6657,6 @@
             }
           },
           "updates": {
-            "4": {
-              "from_version": 3,
-              "to_version": 4,
-              "rows": {
-                "added": 10,
-                "updated": 0,
-                "deleted": 0
-              },
-              "recognition_rows": 10,
-              "metadata_rows": 10,
-              "source_updated_at": "2026-09-09T20:05:57Z",
-              "assets": {
-                "embeddings": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-riftbound/version/4/delta-from-3/embeddings.f16.gz",
-                  "size": 2430,
-                  "sha256": "c6d3037cc6f35cf3c1488b348c7f67a27813ec6fbe4de7dc0507b09048557053"
-                },
-                "records": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-riftbound/version/4/delta-from-3/records.jsonl.gz",
-                  "size": 463,
-                  "sha256": "3ee1d14b17535ec9a51d73c4f52f2fc03ee243e5a4585b14c5eb37905c51e839"
-                }
-              }
-            },
             "5": {
               "from_version": 4,
               "to_version": 5,
@@ -7376,6 +7347,30 @@
                   "sha256": "83a1a645724690ece96ee0340445ec83ce17d45ef7b3398458e3afce4861dc63"
                 }
               }
+            },
+            "34": {
+              "from_version": 33,
+              "to_version": 34,
+              "rows": {
+                "added": 0,
+                "updated": 26,
+                "deleted": 0
+              },
+              "recognition_rows": 26,
+              "metadata_rows": 26,
+              "source_updated_at": "2026-12-15T20:10:36Z",
+              "assets": {
+                "embeddings": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-riftbound/version/34/delta-from-33/embeddings.f16.gz",
+                  "size": 6188,
+                  "sha256": "c46e7fea2c5eebd9fb441374a463b0fd41eca1cd8bedb021071e95df550f49a8"
+                },
+                "records": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-riftbound/version/34/delta-from-33/records.jsonl.gz",
+                  "size": 863,
+                  "sha256": "9336cdd069dcc0af86b8401c1534060cc68c646a53cdff383ac0dd2ec94e4810"
+                }
+              }
             }
           }
         },
@@ -7389,9 +7384,9 @@
             "result_identifier": "tcgplayer_product",
             "recommended": true
           },
-          "current_version": 33,
+          "current_version": 34,
           "rows": 10812,
-          "source_updated_at": "2026-12-14T20:06:31Z",
+          "source_updated_at": "2026-12-15T20:10:36Z",
           "base": {
             "version": 30,
             "rows": 10811,
@@ -7410,30 +7405,6 @@
             }
           },
           "updates": {
-            "4": {
-              "from_version": 3,
-              "to_version": 4,
-              "rows": {
-                "added": 0,
-                "updated": 6,
-                "deleted": 0
-              },
-              "recognition_rows": 6,
-              "metadata_rows": 2,
-              "source_updated_at": "2026-08-13T20:05:11Z",
-              "assets": {
-                "embeddings": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-swu/version/4/delta-from-3/embeddings.f16.gz",
-                  "size": 1499,
-                  "sha256": "01b3731fa08000da03a1fe6c3938d6a762b4c77a5bb386eba15f06c76f0b6194"
-                },
-                "records": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-swu/version/4/delta-from-3/records.jsonl.gz",
-                  "size": 344,
-                  "sha256": "cd6fd8aa189d287d8f9fd34425aee6ae743680f99d337499149e4a56d20d5ae6"
-                }
-              }
-            },
             "5": {
               "from_version": 4,
               "to_version": 5,
@@ -8127,6 +8098,30 @@
                   "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-swu/version/33/delta-from-32/records.jsonl.gz",
                   "size": 238,
                   "sha256": "604def798345bc4b49503b4a7b1d5f5cbdf2c548d463de7b3a7677e2607ccbfe"
+                }
+              }
+            },
+            "34": {
+              "from_version": 33,
+              "to_version": 34,
+              "rows": {
+                "added": 0,
+                "updated": 1,
+                "deleted": 0
+              },
+              "recognition_rows": 1,
+              "metadata_rows": 0,
+              "source_updated_at": "2026-12-15T20:10:36Z",
+              "assets": {
+                "embeddings": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-swu/version/34/delta-from-33/embeddings.f16.gz",
+                  "size": 279,
+                  "sha256": "8781d5a687f6166e89ce8c533c218e6da4dfa70b932b6d5f73757a86f43dd7a6"
+                },
+                "records": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/tcgplayer-swu/version/34/delta-from-33/records.jsonl.gz",
+                  "size": 160,
+                  "sha256": "2a448411723419b27eb4079ad6ffe12b38012b3bde92a00669eaaa868a01e7a9"
                 }
               }
             }
