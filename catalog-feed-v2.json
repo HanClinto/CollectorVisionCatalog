@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T07:23:33Z",
+  "checked_at": "2026-12-27T07:22:49Z",
   "families": {
     "milo1": {
       "embedding": {
@@ -20,9 +20,9 @@
             "result_identifier": "scryfall_card",
             "recommended": true
           },
-          "current_version": 125,
+          "current_version": 126,
           "rows": 115128,
-          "source_updated_at": "2026-12-25T22:06:29.602Z",
+          "source_updated_at": "2026-12-26T22:06:31.912Z",
           "base": {
             "version": 120,
             "rows": 115121,
@@ -41,30 +41,6 @@
             }
           },
           "updates": {
-            "96": {
-              "from_version": 95,
-              "to_version": 96,
-              "rows": {
-                "added": 1,
-                "updated": 29,
-                "deleted": 0
-              },
-              "recognition_rows": 30,
-              "metadata_rows": 7,
-              "source_updated_at": "2026-11-24T22:06:13.505Z",
-              "assets": {
-                "embeddings": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/scryfall-mtg/version/96/delta-from-95/embeddings.f16.gz",
-                  "size": 7132,
-                  "sha256": "80cf1bcbb041a5c9b3b100e04fed718c52ba4c166f7e3716116b7bc5c82c5279"
-                },
-                "records": {
-                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/scryfall-mtg/version/96/delta-from-95/records.jsonl.gz",
-                  "size": 2412,
-                  "sha256": "15a79e0eee1a1c2f5bbab467ba7e02639741bfd52cc1df5f919c608fecbb17b9"
-                }
-              }
-            },
             "97": {
               "from_version": 96,
               "to_version": 97,
@@ -758,6 +734,30 @@
                   "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/scryfall-mtg/version/125/delta-from-124/records.jsonl.gz",
                   "size": 208,
                   "sha256": "b8ab8dd32923b0c2de09f517d44880550caba796a969bd4fae26c6ced5544e2f"
+                }
+              }
+            },
+            "126": {
+              "from_version": 125,
+              "to_version": 126,
+              "rows": {
+                "added": 0,
+                "updated": 1,
+                "deleted": 0
+              },
+              "recognition_rows": 1,
+              "metadata_rows": 0,
+              "source_updated_at": "2026-12-26T22:06:31.912Z",
+              "assets": {
+                "embeddings": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/scryfall-mtg/version/126/delta-from-125/embeddings.f16.gz",
+                  "size": 279,
+                  "sha256": "f3ba37cca6a3d527fffdade734fc6f7b62b70f0c4d650152d388f4703fe38312"
+                },
+                "records": {
+                  "url": "https://hanclinto.github.io/CollectorVisionCatalog/catalog-v2/scryfall-mtg/version/126/delta-from-125/records.jsonl.gz",
+                  "size": 220,
+                  "sha256": "db9617b74ebe58560b9c118dc0d91bdc10fdde6e2226efa048443e6c6f5a164e"
                 }
               }
             }
